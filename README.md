@@ -1,0 +1,2 @@
+# Odamiylik
+ O‘zingizni tiying
